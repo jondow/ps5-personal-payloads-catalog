@@ -2,19 +2,6 @@
   "name": "Personal Repository",
   "payloads": [
     {
-      "id": "felipemelchior-driftcheck5",
-      "name": "driftcheck5",
-      "description": "Controller tester for jailbroken PS5",
-      "filename": "DriftCheck.elf",
-      "version": "01.000.000",
-      "url": "https://github.com/felipemelchior/driftcheck5/releases/download/01.000.000/DriftCheck.elf",
-      "author": "felipemelchior",
-      "source": "https://github.com/felipemelchior/driftcheck5",
-      "last_update": "2026-10-10",
-      "checksum": "99f14fd628d0be27e981cc45781ef067c6ae8e640706e4c2cc273edf87de01fb",
-      "details_url": "https://raw.githubusercontent.com/felipemelchior/driftcheck5/main/README.md"
-    },
-    {
       "id": "stonedmodder-prospero-menu",
       "name": "Prospero-Menu",
       "description": "Community expandable overlay system for homebrewed PS5",

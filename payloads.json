@@ -2,19 +2,6 @@
   "name": "Personal Repository",
   "payloads": [
     {
-      "id": "tsuramatsu1-apr-emu-updater",
-      "name": "apr-emu-updater",
-      "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
-      "filename": "apr_emu_updater_v2.0.6.elf",
-      "version": "2.0.6",
-      "url": "https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf",
-      "author": "tsuramatsu1",
-      "source": "https://github.com/tsuramatsu1/apr-emu-updater",
-      "last_update": "2026-08-29",
-      "checksum": "4f04464283a6a551883e40e36b59134ecad0e38ecbb7ea89cbec3f91a3bd9122",
-      "details_url": "https://raw.githubusercontent.com/tsuramatsu1/apr-emu-updater/main/README.md"
-    },
-    {
       "id": "felipemelchior-driftcheck5",
       "name": "driftcheck5",
       "description": "Controller tester for jailbroken PS5",

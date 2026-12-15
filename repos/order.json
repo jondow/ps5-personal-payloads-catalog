@@ -1,3 +1,36 @@
 {
-  "order": []
+  "order": [
+    {
+      "repo": "saawant12/orbit-store-ps5",
+      "added": "2026-12-15T22:09:15Z"
+    },
+    {
+      "repo": "lazyboy6791/PS5HomeScreenManager",
+      "added": "2026-12-15T22:09:15Z"
+    },
+    {
+      "repo": "jimnastic89/gt7patcher",
+      "added": "2026-12-15T22:09:15Z"
+    },
+    {
+      "repo": "devchmod/TITAN-CORE",
+      "added": "2026-12-15T22:09:15Z"
+    },
+    {
+      "repo": "imanrep/fc27squadupdater",
+      "added": "2026-12-15T22:09:15Z"
+    },
+    {
+      "repo": "gcoding97/PS5-Game-Compressor",
+      "added": "2026-12-15T22:09:15Z"
+    },
+    {
+      "repo": "Swordpdf/ps5-mvfg",
+      "added": "2026-12-15T22:09:15Z"
+    },
+    {
+      "repo": "quer3q/kraken-mount",
+      "added": "2026-12-15T22:09:15Z"
+    }
+  ]
 }

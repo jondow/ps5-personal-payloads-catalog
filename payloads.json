@@ -1,4 +1,122 @@
 {
   "name": "Personal Repository",
-  "payloads": []
+  "payloads": [
+    {
+      "id": "saawant12-orbit-store-ps5",
+      "name": "orbit-store-ps5",
+      "description": "A modern PS5 download manager with a native TV app, phone controls and Orbit Zero for Mac, Windows and Linux.",
+      "filename": "orbit_store.elf",
+      "version": "1.9.7",
+      "url": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf",
+      "author": "saawant12",
+      "source": "https://github.com/saawant12/orbit-store-ps5",
+      "last_update": "2026-11-23",
+      "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
+      "details_url": "https://raw.githubusercontent.com/saawant12/orbit-store-ps5/main/README.md"
+    },
+    {
+      "id": "lazyboy6791-ps5homescreenmanager",
+      "name": "PS5HomeScreenManager",
+      "description": "It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile Icons, Still & Live Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
+      "filename": "HomeScreenManager.elf",
+      "version": "2.4",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.4/HomeScreenManager.elf",
+      "author": "lazyboy6791",
+      "source": "https://github.com/lazyboy6791/PS5HomeScreenManager",
+      "last_update": "2026-12-14",
+      "checksum": "a0b08e71d3cd019303319a06fb335126ab0968179edf47e80fc75c5051527e76",
+      "details_url": "https://raw.githubusercontent.com/lazyboy6791/PS5HomeScreenManager/main/README.md"
+    },
+    {
+      "id": "jimnastic89-gt7patcher",
+      "name": "gt7patcher",
+      "description": "",
+      "filename": "gt7patcher.elf",
+      "version": "0.41",
+      "url": "https://github.com/jimnastic89/gt7patcher/releases/download/0.41/gt7patcher.elf",
+      "author": "jimnastic89",
+      "source": "https://github.com/jimnastic89/gt7patcher",
+      "last_update": "2026-11-22",
+      "checksum": "4f9902f4bda459b782b6bcd82b0232f36996dfa2f9b8c8d1d1d81edccaa97d6f",
+      "details_url": "https://raw.githubusercontent.com/jimnastic89/gt7patcher/main/README.md"
+    },
+    {
+      "id": "devchmod-titan-core",
+      "name": "TITAN-CORE",
+      "description": "PS5 game workspace with native FPKG mounting, USB installation, live diagnostics and a multilingual web interface.",
+      "filename": "TITAN-CORE-v1.0.elf",
+      "version": "1.0.0",
+      "url": "https://github.com/devchmod/TITAN-CORE/releases/download/v1.0.0/TITAN-CORE-v1.0.elf",
+      "author": "devchmod",
+      "source": "https://github.com/devchmod/TITAN-CORE",
+      "last_update": "2026-11-16",
+      "checksum": "50f074700fc4f427ae87fb2cb986ad07d633ef01799077953817a6ffded7f91d",
+      "details_url": "https://raw.githubusercontent.com/devchmod/TITAN-CORE/main/README.md"
+    },
+    {
+      "id": "imanrep-fc27squadupdater",
+      "name": "fc27squadupdater",
+      "description": "FC27 Squad Updater [PPSA34015]",
+      "filename": "fc27-squad-updater.elf",
+      "version": "1.1.0",
+      "url": "https://github.com/imanrep/fc27squadupdater/releases/download/v1.1.0/fc27-squad-updater.elf",
+      "author": "imanrep",
+      "source": "https://github.com/imanrep/fc27squadupdater",
+      "last_update": "2026-12-13",
+      "checksum": "1869201ca29dd85f24c18db2c939ae25d988d722a131b0b0f338ded2af5360f0",
+      "details_url": "https://raw.githubusercontent.com/imanrep/fc27squadupdater/main/README.md"
+    },
+    {
+      "id": "gcoding97-ps5-game-compressor",
+      "name": "PS5-Game-Compressor",
+      "description": "Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games",
+      "filename": "game-compressor.elf",
+      "version": "1.1.1",
+      "url": "https://github.com/gcoding97/PS5-Game-Compressor/releases/download/v1.1.1/game-compressor.elf",
+      "author": "gcoding97",
+      "source": "https://github.com/gcoding97/PS5-Game-Compressor",
+      "last_update": "2026-10-02",
+      "checksum": "5fec05b8a3cb89bafbc97970d5d68d9f31e6fcde873b5523243890e50836592b",
+      "details_url": "https://raw.githubusercontent.com/gcoding97/PS5-Game-Compressor/main/README.md"
+    },
+    {
+      "id": "swordpdf-ps5-mvfg-auto-mvfg120",
+      "name": "auto-mvfg120",
+      "description": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu",
+      "filename": "auto-mvfg120.elf",
+      "version": "0.9",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg",
+      "last_update": "2026-12-04",
+      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
+      "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-mvfg/main/README.md"
+    },
+    {
+      "id": "swordpdf-ps5-mvfg-mvfg120",
+      "name": "mvfg120",
+      "description": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu",
+      "filename": "mvfg120.elf",
+      "version": "0.9",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg",
+      "last_update": "2026-12-04",
+      "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
+      "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-mvfg/main/README.md"
+    },
+    {
+      "id": "quer3q-kraken-mount",
+      "name": "kraken-mount",
+      "description": "Minimalist PS5/PS4 game mounter and Library manager",
+      "filename": "kraken-mount.elf",
+      "version": "0.5.1",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
+      "author": "quer3q",
+      "source": "https://github.com/quer3q/kraken-mount",
+      "last_update": "2026-12-14",
+      "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
+      "details_url": "https://raw.githubusercontent.com/quer3q/kraken-mount/main/README.md"
+    }
+  ]
 }

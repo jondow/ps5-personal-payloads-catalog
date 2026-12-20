@@ -80,6 +80,32 @@
       "details_url": "https://raw.githubusercontent.com/gcoding97/PS5-Game-Compressor/main/README.md"
     },
     {
+      "id": "swordpdf-ps5-fgng-ps5-fg-ng-1.0.0",
+      "name": "ps5-fg-ng (1.0.0)",
+      "description": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
+      "filename": "ps5-fg-ng-1.0.0.elf",
+      "version": "1.0.0",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/ps5-fgng",
+      "last_update": "2026-12-19",
+      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
+      "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-fgng/main/README.md"
+    },
+    {
+      "id": "swordpdf-ps5-fgng-ps5-fg-ng-1.0.0-lsfg4",
+      "name": "ps5-fg-ng (1.0.0-lsfg4)",
+      "description": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
+      "filename": "ps5-fg-ng-1.0.0-lsfg4.elf",
+      "version": "1.0.0",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0-lsfg4.elf",
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/ps5-fgng",
+      "last_update": "2026-12-19",
+      "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
+      "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-fgng/main/README.md"
+    },
+    {
       "id": "quer3q-kraken-mount",
       "name": "kraken-mount",
       "description": "Minimalist PS5/PS4 game mounter and Library manager",
@@ -91,6 +117,19 @@
       "last_update": "2026-12-19",
       "checksum": "a537692f940034c70371f72fada42314cddecc1500140fe1cf9df60b4f77bf83",
       "details_url": "https://raw.githubusercontent.com/quer3q/kraken-mount/main/README.md"
+    },
+    {
+      "id": "windystrife-ps5-vicefx",
+      "name": "ps5-vicefx",
+      "description": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
+      "filename": "ps5-vicefx-1.0.0.elf",
+      "version": "1.0.0",
+      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.0.0/ps5-vicefx-1.0.0.elf",
+      "author": "windystrife",
+      "source": "https://github.com/windystrife/ps5-vicefx",
+      "last_update": "2026-12-20",
+      "checksum": "2287ae1d8083eb4032a92723076e0c54ba4a6d40ac35bd7f8eab928c781e2e0d",
+      "details_url": "https://raw.githubusercontent.com/windystrife/ps5-vicefx/main/README.md"
     }
   ]
 }

@@ -19,12 +19,12 @@
       "name": "PS5HomeScreenManager",
       "description": "It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile Icons, Still & Live Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
       "filename": "HomeScreenManager.elf",
-      "version": "2.4",
-      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.4/HomeScreenManager.elf",
+      "version": "2.5",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.5/HomeScreenManager.elf",
       "author": "lazyboy6791",
       "source": "https://github.com/lazyboy6791/PS5HomeScreenManager",
-      "last_update": "2026-12-14",
-      "checksum": "a0b08e71d3cd019303319a06fb335126ab0968179edf47e80fc75c5051527e76",
+      "last_update": "2026-12-24",
+      "checksum": "d181ee545d858c277e49df56b4fc52fd3e9b7b2f9efafc034c6453292b10fc54",
       "details_url": "https://raw.githubusercontent.com/lazyboy6791/PS5HomeScreenManager/main/README.md"
     },
     {
@@ -122,13 +122,13 @@
       "id": "windystrife-ps5-vicefx",
       "name": "ps5-vicefx",
       "description": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
-      "filename": "ps5-vicefx-1.1.1.elf",
-      "version": "1.1.1",
-      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.1/ps5-vicefx-1.1.1.elf",
+      "filename": "ps5-vicefx-1.1.2.elf",
+      "version": "1.1.2",
+      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.2/ps5-vicefx-1.1.2.elf",
       "author": "windystrife",
       "source": "https://github.com/windystrife/ps5-vicefx",
-      "last_update": "2026-12-23",
-      "checksum": "07734e8a01cb8efa04409abaf1ca3e3e709056989782c87aecd25b3b5dbc5fae",
+      "last_update": "2026-12-24",
+      "checksum": "cf5eff9bae0304ed0cdcc5754f220e74360007a3027e7c26048a41e4bbafe461",
       "details_url": "https://raw.githubusercontent.com/windystrife/ps5-vicefx/main/README.md"
     }
   ]
